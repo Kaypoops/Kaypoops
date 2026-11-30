@@ -19,7 +19,7 @@
 
 <div align="center">
 
-## Kingsley O. C/O Valerie I.
+## Kingsley O.
 
 **Architect | Web Development | UI/UX & Computer Literacy | Web Designer | FrontEnd | BackEnd | Full Stack Learner |**
 
